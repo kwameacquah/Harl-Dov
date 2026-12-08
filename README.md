@@ -168,7 +168,7 @@ or team before presenting it as firm photography.
 ## 5. Design notes
 
 - **Colours:** wine `#550115` for headings, buttons, links and footer accents. Grey `#939292` only for borders, icons and dividers (it is too light for text). Body text is `#1f1f1f` on white or warm off-white `#faf8f5`.
-- **Fonts (self-hosted via Fontsource):** Noto Serif for headings (close to the logo wordmark), Source Sans 3 for body text. No requests go to Google Fonts.
+- **Fonts (self-hosted via Fontsource):** Poppins for headings and body text. No requests go to Google Fonts.
 - **Logo:** `src/lib/logo.mjs` is a vector recreation of the supplied logo, used for the header, footer, favicon and share image. Run `npm run brand-assets` after editing the artwork.
 - **Accessibility (WCAG 2.2 AA):** skip link, visible focus outlines, labelled landmarks, native `<details>` mobile menu, 48px touch targets, contrast-checked colours, form errors linked to fields, and reduced-motion support.
 - **SEO:** per-page titles and descriptions, canonical URLs, Open Graph and Twitter tags, `AccountingService` structured data on the home page, sitemap and robots.txt.
