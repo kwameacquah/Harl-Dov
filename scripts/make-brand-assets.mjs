@@ -18,11 +18,13 @@ const whiteLogoSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${MAR
 
 const markSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${MARK_W} ${MARK_H}" role="img" aria-label="Harleigh Dover"><title>Harleigh Dover</title>${markMarkup({ id: 'hdm' })}</svg>\n`;
 
-// Reduce the number of diagonals so the truss stays distinct at 16px.
+const iconScale = 60 / MARK_W;
+const iconTop = (64 - FULL_H * iconScale) / 2;
 const faviconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <rect width="64" height="64" rx="10" fill="#faf8f5"/>
-  <path d="M4 16h56v6H4zM4 42h56v6H4z" fill="${BRAND.wine}"/>
-  <path d="M7 22l20 20M18 22l20 20M22 42l20-20M29 22l20 20M40 22l17 17" fill="none" stroke="${BRAND.grey}" stroke-width="4"/>
+  <g transform="translate(2 ${iconTop}) scale(${iconScale})">
+    ${markMarkup({ id: 'favicon' })}${wordmarkMarkup()}
+  </g>
 </svg>\n`;
 
 // Open Graph image, 1200x630
